@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://www.quantalabs.cc/logo.png" alt="QuantaLabs Logo" width="120" />
+  <img src="https://www.quantalabs.cc/logo/quantalabs-logo-transparent.png" alt="QuantaLabs Logo" width="120" />
 
   # QuantaLabs Private Limited
 
